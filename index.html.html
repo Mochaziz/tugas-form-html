@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Form HTML - Pendaftaran Mahasiswa</title>
+</head>
+<body>
+
+    <h1>Form Pendaftaran Mahasiswa Baru</h1>
+    <p>Silakan isi data diri Anda dengan lengkap dan benar.</p>
+
+    <form action="halaman-konfirmasi.html" method="get">
+        
+        <fieldset>
+            <legend>Data Pribadi</legend>
+            
+            <p>
+                <label for="nama_lengkap">Nama Lengkap:</label><br>
+                <input type="text" id="nama_lengkap" name="nama_lengkap" required>
+            </p>
+
+            <p>
+                <label for="nim">NIM (Nomor Induk Mahasiswa):</label><br>
+                <input type="text" id="nim" name="nim" required>
+            </p>
+            
+            <p>
+                <label for="tanggal_lahir">Tanggal Lahir:</label><br>
+                <input type="date" id="tanggal_lahir" name="tanggal_lahir">
+            </p>
+
+            <p>
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" id="laki_laki" name="jenis_kelamin" value="Laki-laki">
+                <label for="laki_laki">Laki-laki</label><br>
+                <input type="radio" id="perempuan" name="jenis_kelamin" value="Perempuan">
+                <label for="perempuan">Perempuan</label>
+            </p>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Informasi Akademik & Kontak</legend>
+            <p>
+                <label for="jurusan">Pilih Jurusan:</label><br>
+                <select id="jurusan" name="jurusan">
+                    <option value="teknik_informatika">Teknik Informatika</option>
+                    <option value="sistem_informasi">Sistem Informasi</option>
+                    <option value="desain_komunikasi_visual">Desain Komunikasi Visual</option>
+                    <option value="manajemen">Manajemen</option>
+                    <option value="akuntansi">Akuntansi</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email">
+            </p>
+            
+            <p>
+                <label for="alamat">Alamat:</label><br>
+                <textarea id="alamat" name="alamat" rows="4" cols="50"></textarea>
+            </p>
+
+        </fieldset>
+
+        <br>
+        
+        <input type="submit" value="Kirim Data">
+        <input type="reset" value="Ulangi Isian">
+
+    </form>
+
+</body>
+</html>
